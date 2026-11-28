@@ -1,3 +1,8 @@
+## 0.8.1
+
+- fix an error when reporting unclassified unnecessary keys (thanks to Jonas Wanke)
+  - https://github.com/mj-hd/flutter_hooks_lint_plugin/pull/38
+
 ## 0.8.0
 
 - bump analyzer 14 (thanks to @keigomichi -san)

@@ -36,7 +36,7 @@ Add the `flutter_hooks_lint_plugin` plugin directive to your `analysis_options.y
 ```yaml
 plugins:
   flutter_hooks_lint_plugin:
-    version: ^0.8.0
+    version: ^0.8.1
     diagnostics:
       exhaustive_keys: true
       rules_of_hooks: true
